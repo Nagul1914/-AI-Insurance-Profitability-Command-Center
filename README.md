@@ -7,7 +7,7 @@ Live executive dashboard for insurance profitability, claims, churn, cross-sell,
 ## Live Links
 
 - GitHub repo: https://github.com/Nagul1914/-AI-Insurance-Profitability-Command-Center
-- Deployment: pending final Vercel deployment
+- Deployment: https://ai-insurance-profitability-command.vercel.app
 
 ## Business Question
 
