@@ -1,0 +1,28 @@
+{
+  "claim_severity_model": {
+    "model": "XGBoost Regressor",
+    "target": "Total Claim Amount",
+    "mae": 102.36,
+    "rmse": 150.25,
+    "r2": 0.8443,
+    "test_rows": 2193
+  },
+  "churn_model": {
+    "model": "XGBoost Classifier",
+    "target": "Documented churn proxy label",
+    "roc_auc": 0.976,
+    "accuracy": 0.9211,
+    "precision": 0.8951,
+    "recall": 0.8437,
+    "test_rows": 2193
+  },
+  "cross_sell_model": {
+    "model": "XGBoost Classifier",
+    "target": "Documented cross-sell proxy label",
+    "roc_auc": 0.9714,
+    "accuracy": 0.9166,
+    "precision": 0.926,
+    "recall": 0.8531,
+    "test_rows": 2193
+  }
+}
